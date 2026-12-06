@@ -20,6 +20,11 @@ ExecReload=/opt/zextras/common/sbin/amavisd \
   -c /opt/zextras/conf/amavisd.conf reload
 RestartSec=3s
 Restart=on-failure
+# A SIGHUP that reaches amavisd while it re-executes after a reload kills the
+# master, and systemd counts a SIGHUP death as a clean exit that on-failure
+# does not restart: mail stays deferred with no content filter (CO-4987).
+# A stop sends SIGTERM, so this only brings back a master killed by a HUP.
+RestartForceExitStatus=SIGHUP
 
 # Hardening
 PrivateTmp=yes
