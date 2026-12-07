@@ -1,5 +1,5 @@
 pkgname="carbonio-perl-cache-fastmmap"
-pkgver="1.66" # renovate: datasource=cpan depName=Cache::FastMmap
+pkgver="1.67" # renovate: datasource=cpan depName=Cache::FastMmap
 pkgrel="1"
 pkgdesc="Uses an mmap'ed file to act as a shared memory interprocess cache"
 arch=('aarch64' 'x86_64')
@@ -18,7 +18,7 @@ priority="important"
 source=(
   "https://cpan.metacpan.org/authors/id/R/RO/ROBM/Cache-FastMmap-${pkgver}.tar.gz"
 )
-sha256sums=('b446c12e2ee80550c1f91bcd909b01d3568114087fd43d4b5eaaa2bc6089e245')
+sha256sums=('72956ceb2b14d1cd2731894cb875b2c4a23f8428054c47eab0cd53ead0805bea')
 
 build() {
   cd "${srcdir}/Cache-FastMmap-${pkgver}"
