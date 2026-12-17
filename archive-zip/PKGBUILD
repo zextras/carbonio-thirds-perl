@@ -1,6 +1,6 @@
 pkgname="carbonio-perl-archive-zip"
-pkgver="1.68" # renovate: datasource=cpan depName=Archive::Zip
-pkgrel="3"
+pkgver="1.70" # renovate: datasource=cpan depName=Archive::Zip
+pkgrel="1"
 pkgdesc="Provide an interface to ZIP archive files"
 arch=('any')
 maintainer="Zextras <packages@zextras.com>"
@@ -20,7 +20,7 @@ priority="important"
 source=(
   "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-${pkgver}.tar.gz"
 )
-sha256sums=('984e185d785baf6129c6e75f8eb44411745ac00bf6122fb1c8e822a3861ec650')
+sha256sums=('8ac866983d05205f83ff44900d6aac9ca627b23d02a3caed519f7911e4f9c858')
 
 build() {
   cd "${srcdir}/Archive-Zip-${pkgver}"
