@@ -1,6 +1,6 @@
 pkgname="carbonio-perl-net-ssleay"
-pkgver="1.96" # renovate: datasource=cpan depName=Net::SSLeay
-pkgrel="3"
+pkgver="1.98" # renovate: datasource=cpan depName=Net::SSLeay
+pkgrel="1"
 pkgdesc="Perl bindings for OpenSSL"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -21,7 +21,7 @@ source=(
   "https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-${pkgver}.tar.gz"
   "cross-openssl-version.patch"
 )
-sha256sums=('ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753'
+sha256sums=('72c438275fe298494b057d4cf7d15832d24a4f3360d8511083b835de64d21401'
   'b0f4cec5ea636bb7f66c024cee4d1d14d4f4a5c26a5caf61b581489bead421b1')
 
 prepare() {
