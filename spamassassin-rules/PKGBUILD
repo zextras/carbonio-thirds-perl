@@ -1,7 +1,7 @@
-_revision="r1928015"
+_revision="r1941940"
 pkgname="carbonio-spamassassin-rules"
-pkgver="4.0.2"
-pkgrel="2"
+pkgver="4.0.3"
+pkgrel="1"
 pkgdesc="Default ruleset for SpamAssassin"
 arch=('any')
 maintainer="Zextras <packages@zextras.com>"
@@ -29,7 +29,7 @@ source=(
   "https://archive.apache.org/dist/spamassassin/source/Mail-SpamAssassin-rules-${pkgver}.${_revision}.tgz"
 )
 sha256sums=(
-  'f82128687117113dbe40bdc4e3141b87f96c2b01519c9022597da47e726a613e'
+  '5297f4e032973e76c278971b3c93a3fcec37da15b82ee32622eab0aa5b4dda24'
 )
 
 package() {
