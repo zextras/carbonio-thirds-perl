@@ -1,6 +1,6 @@
 pkgname="carbonio-perl-mail-spamassassin"
-pkgver="4.0.2" # renovate: datasource=cpan depName=Mail::SpamAssassin
-pkgrel="7"
+pkgver="4.0.3" # renovate: datasource=cpan depName=Mail::SpamAssassin
+pkgrel="1"
 pkgdesc="Spam detector and markup engine"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -57,7 +57,7 @@ source=(
   "https://cpan.metacpan.org/authors/id/G/GB/GBECHIS/Mail-SpamAssassin-${pkgver}.tar.gz"
   "systemd-tmpfile.conf"
 )
-sha256sums=('c521be978cef3d49b1e139477ca60a0bd498345fc98274796e44161fae49a17f'
+sha256sums=('b741c964bc2a821d887cb6e18ea50f1c97756b8e28b51b92ccb50f8dc17e46fd'
   'db9cc39fad18e9ac4a9ed9443587bdf29a0ac9f6c8dbcb5a0b658e9f7c38d211')
 
 build() {
