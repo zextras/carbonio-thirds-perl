@@ -240,6 +240,14 @@
       "install": true
     },
     {
+      "name": "class-inspector",
+      "install": true
+    },
+    {
+      "name": "file-sharedir",
+      "install": true
+    },
+    {
       "name": "xml-parser",
       "install": true
     },
