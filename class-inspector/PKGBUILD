@@ -1,0 +1,36 @@
+pkgname="carbonio-perl-class-inspector"
+pkgver="1.36" # renovate: datasource=cpan depName=Class::Inspector
+pkgrel="1"
+pkgdesc="Get information about a class and its structure"
+arch=('any')
+maintainer="Zextras <packages@zextras.com>"
+url="https://github.com/zextras"
+license=('Artistic-1.0-Perl OR GPL-1.0-or-later')
+depends__apt=(
+  "perl"
+)
+depends__yum=(
+  "perl-core"
+  "perl"
+)
+section="libs"
+priority="important"
+source=(
+  "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/Class-Inspector-${pkgver}.tar.gz"
+)
+sha256sums=('cc295d23a472687c24489d58226ead23b9fdc2588e522f0b5f0747741700694e')
+
+build() {
+  cd "${srcdir}/Class-Inspector-${pkgver}"
+  perl -I /opt/zextras/common/lib/perl5 Makefile.PL INSTALL_BASE=/opt/zextras/common \
+    INSTALLSITEMAN1DIR=/opt/zextras/common/share/man/man1 INSTALLSITEMAN3DIR=/opt/zextras/common/share/man/man3 \
+    LIB=/opt/zextras/common/lib/perl5 LIBS="-L/opt/zextras/common/lib -lssl -lcrypto" INC="-I/opt/zextras/common/include"
+  make
+}
+
+package() {
+  cd "${srcdir}/Class-Inspector-${pkgver}"
+  make install DESTDIR="${pkgdir}"
+  find "${pkgdir}" -name '.packlist' -delete
+  find "${pkgdir}" -name '*.pod' -delete
+}
