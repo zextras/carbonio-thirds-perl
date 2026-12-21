@@ -1,5 +1,5 @@
 pkgname="carbonio-perl-timedate"
-pkgver="2.35" # renovate: datasource=cpan depName=Date::Format
+pkgver="2.40" # renovate: datasource=cpan depName=Date::Format
 pkgrel="1"
 pkgdesc="Date formatting subroutines"
 arch=('any')
@@ -18,7 +18,7 @@ priority="important"
 source=(
   "https://cpan.metacpan.org/authors/id/A/AT/ATOOMIC/TimeDate-${pkgver}.tar.gz"
 )
-sha256sums=('baddd0306ae2e86e9ec28d3de5439e514643e80b3735e43bd0fbb426d73304de')
+sha256sums=('c896ea5f201836334cb426eb1dcc15c3285829f921add6c76795b8b8405eab1f')
 
 build() {
   cd "${srcdir}/TimeDate-${pkgver}"
