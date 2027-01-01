@@ -1,6 +1,6 @@
 pkgname="carbonio-perl-bit-vector"
-pkgver="7.4" # renovate: datasource=cpan depName=Bit::Vector
-pkgrel="3"
+pkgver="7.5" # renovate: datasource=cpan depName=Bit::Vector
+pkgrel="1"
 pkgdesc="Efficient bit vector, set of integers and big int math library"
 arch=('aarch64' 'x86_64')
 maintainer="Zextras <packages@zextras.com>"
@@ -18,9 +18,9 @@ depends__yum=(
 section="libs"
 priority="important"
 source=(
-  "https://cpan.metacpan.org/authors/id/S/ST/STBEY/Bit-Vector-${pkgver}.tar.gz"
+  "https://cpan.metacpan.org/authors/id/S/SH/SHLOMIF/Bit-Vector-${pkgver}.tar.gz"
 )
-sha256sums=('3c6daa671fecfbc35f92a9385b563d65f50dfc6bdc8b4805f9ef46c0d035a926')
+sha256sums=('23979226b47db204b80eb3358fa49bd27322a239dc109b51bcdebb91548e818e')
 
 build() {
   cd "${srcdir}/Bit-Vector-${pkgver}"
